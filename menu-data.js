@@ -2,10 +2,10 @@
 window.WOK_MENU = {
   steps: ['ברוכים הבאים', 'בסיס', 'ירקות', 'חלבון', 'רטבים ותוספות', 'שתייה'],
   bases: [
-    { id: 'rice', name: 'אורז', image: 'assets/illustrations/rice.webp' },
-    { id: 'egg-noodles', name: 'אטריות ביצים', image: 'assets/illustrations/egg-noodles.webp' },
-    { id: 'rice-noodles', name: 'אטריות אורז', image: 'assets/illustrations/rice-noodles.webp' },
-    { id: 'teff', name: 'פסטה מקמח טף', image: 'assets/illustrations/teff-pasta.webp' }
+    { id: 'rice', name: 'אורז', image: 'assets/rice.png' },
+    { id: 'egg-noodles', name: 'אטריות ביצים', image: 'assets/egg-noodles.png' },
+    { id: 'rice-noodles', name: 'אטריות אורז', image: 'assets/rice-noodles.png' },
+    { id: 'teff', name: 'פסטה מקמח טף', image: 'assets/teff-pasta.png' }
   ],
   vegetables: [
     { id: 'onion', name: 'בצל לבן' }, { id: 'sprouts', name: 'נבטים' },
@@ -15,10 +15,10 @@ window.WOK_MENU = {
     { id: 'chili', name: 'פלפל חריף' }, { id: 'red-onion', name: 'בצל סגול' }
   ],
   proteins: [
-    { id: 'chicken', name: 'עוף', price: 48, image: 'assets/illustrations/chicken-wok.webp' },
-    { id: 'beef', name: 'בקר', price: 54, image: 'assets/illustrations/beef-wok.webp' },
-    { id: 'salmon', name: 'סלמון', price: 54, image: 'assets/illustrations/salmon-wok.webp' },
-    { id: 'tofu', name: 'טופו / סייטן', price: 45, image: 'assets/illustrations/tofu-wok.webp' }
+    { id: 'chicken', name: 'עוף', price: 48, image: 'assets/chicken-wok.png' },
+    { id: 'beef', name: 'בקר', price: 54, image: 'assets/beef-wok.png' },
+    { id: 'salmon', name: 'סלמון', price: 54, image: 'assets/salmon-wok.png' },
+    { id: 'tofu', name: 'טופו / סייטן', price: 45, image: 'assets/tofu-wok.png' }
   ],
   sauces: [
     { id: 'teriyaki', name: 'טריאקי' }, { id: 'peanut', name: 'חמאת בוטנים' },
@@ -45,9 +45,9 @@ window.WOK_MENU = {
       { id: 'flavored-water', name: 'מים בטעמים', price: 12 }
     ] },
     { name: 'בירות', note: '1/3 ליטר', items: [
-      { id: 'bock', name: 'בזלת דאבל בוק', price: 28, image: 'assets/illustrations/beer.webp' },
-      { id: 'pilsner', name: 'בזלת פילזנר', price: 28, image: 'assets/illustrations/beer.webp' },
-      { id: 'goldstar', name: 'גולדסטאר', price: 25, image: 'assets/illustrations/beer.webp' },
+      { id: 'bock', name: 'בזלת דאבל בוק', price: 28, image: 'assets/bazalet-double-bock.png' },
+      { id: 'pilsner', name: 'בזלת פילזנר', price: 28, image: 'assets/bazalet-pilsner.png' },
+      { id: 'goldstar', name: 'גולדסטאר', price: 25, image: 'assets/goldstar.png' },
       { id: 'unfiltered', name: 'גולדסטאר לא מסוננת', price: 25 }
     ] }
   ]
