@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="999" height="169" viewBox="0 0 999 169" role="img" aria-labelledby="title desc">
+  <title id="title">The Healthy Wok</title>
+  <desc id="desc">Original food-truck emblem, green and orange wordmark, and Hebrew Asian-style healthy wok tagline.</desc>
+  <rect width="999" height="169" rx="18" fill="#084b36"/>
+  <g transform="translate(168 29)" stroke="#faf8f1" stroke-width="3" stroke-linejoin="round">
+    <path d="M4 39h88l23 25v32H4z" fill="#084b36"/>
+    <path d="M9 39V20h69v19M78 43v25h30L87 43z" fill="#faf8f1"/>
+    <path d="M9 39h69v32H9z" fill="#ed850a"/>
+    <path d="M9 40h69M23 42v25m15-25v25m15-25v25m15-25v25"/>
+    <circle cx="27" cy="96" r="12" fill="#084b36"/><circle cx="91" cy="96" r="12" fill="#084b36"/>
+    <path d="M-16 79H-3m-22 10h22" stroke="#ed850a" stroke-linecap="round"/>
+    <path d="M25 7c-12-14 21-8 8-21m17 21c-12-14 21-8 8-21" fill="none" stroke="#ed850a" stroke-linecap="round"/>
+  </g>
+  <text x="318" y="94" fill="#faf8f1" font-family="Georgia,serif" font-size="54" font-weight="bold" font-style="italic">The Healthy <tspan fill="#ed850a">Wok</tspan></text>
+  <path d="M323 126h75m346 0h69" stroke="#ed850a" stroke-width="4" stroke-linecap="round"/>
+  <text x="573" y="133" text-anchor="middle" direction="rtl" fill="#faf8f1" font-family="Arial,sans-serif" font-size="21">ווק בריאות בסגנון אסייתי</text>
+</svg>

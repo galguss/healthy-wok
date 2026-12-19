@@ -1,0 +1,26 @@
+# Public repository allowlist. Source references and development files stay local.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/styles.css
+!/app.js
+!/menu-data.js
+!/README.md
+!/ASSET_PROVENANCE.md
+!/assets/
+/assets/*
+!/assets/illustrations/
+/assets/illustrations/*
+!/assets/illustrations/brand-banner.svg
+!/assets/illustrations/rice.webp
+!/assets/illustrations/egg-noodles.webp
+!/assets/illustrations/rice-noodles.webp
+!/assets/illustrations/teff-pasta.webp
+!/assets/illustrations/chicken-wok.webp
+!/assets/illustrations/beef-wok.webp
+!/assets/illustrations/salmon-wok.webp
+!/assets/illustrations/tofu-wok.webp
+!/assets/illustrations/vegetables.webp
+!/assets/illustrations/sauces.webp
+!/assets/illustrations/beer.webp
